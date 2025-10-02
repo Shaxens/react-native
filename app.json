@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Transport Exceptionnel",
+    "slug": "camion-obstacles",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FF8C00"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.transport.obstacles",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Cette application a besoin d'accéder à l'appareil photo pour prendre des photos d'obstacles.",
+        "NSPhotoLibraryUsageDescription": "Cette application a besoin d'accéder à la galerie pour sélectionner des photos.",
+        "NSLocationWhenInUseUsageDescription": "Cette application a besoin d'accéder à votre position pour enregistrer les coordonnées GPS des obstacles."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FF8C00"
+      },
+      "package": "com.transport.obstacles",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Cette application a besoin d'accéder à l'appareil photo pour prendre des photos d'obstacles."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Cette application a besoin d'accéder à votre position pour enregistrer les coordonnées GPS des obstacles."
+        }
+      ]
+    ]
+  }
+}
